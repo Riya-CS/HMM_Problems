@@ -1,0 +1,42 @@
+{
+  "name": "hmm-algorithms",
+  "version": "1.0.0",
+  "description": "Hidden Markov Models Algorithms Visualizer",
+  "keywords": [
+    "typescript",
+    "react",
+    "hmm",
+    "algorithms"
+  ],
+  "main": "src/index.tsx",
+  "dependencies": {
+    "lucide-react": "0.548.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-scripts": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.38",
+    "@types/react-dom": "18.2.15",
+    "@typescript-eslint/parser": "^5.0.0",
+    "typescript": "4.4.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
